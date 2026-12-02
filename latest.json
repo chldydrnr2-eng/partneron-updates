@@ -1,0 +1,15 @@
+{
+  "version": "3.4.0",
+  "notes": [
+    "새 메뉴 '계정 키우기': 계정 캐릭터(연령·성별·직장·콘셉트)대로 AI가 글을 써요",
+    "글 종류별 하루 개수(일반글·스하리글·쿠파스글)와 팔로워 구간별 권장 개수",
+    "쿠파스 상품을 넣으면 쿠파스 글 본문 첫 줄에 광고 표시, 첫 댓글에 쿠팡 파트너스 문구와 링크가 자동으로 달려요",
+    "업데이트 자동 설치: 새 버전이 나오면 알아서 받아 설치하고, 다시 열면 적용돼요"
+  ],
+  "source": {
+    "url": "https://raw.githubusercontent.com/chldydrnr2-eng/partneron-updates/main/threads_auto-3.4.0-source.zip",
+    "sha256": "2f9a890048a4db470536177ac62acdcc75e7378a68a31dd6b5c48bd75408afc0",
+    "sig": "iK7daEAitpUIKBZ0HHwm+6ZPaHiXc6Vxlz6f8/LGi4WMUyEn8ghHKqVvBe40YXTFwhvrG4AOAC+Ej7TuF5JQEdYSxiNBLamtjzd1q0D5nlj/c9yVzCPKP9IWwwB8eEjP8RllCB0lWX4Q8pTkFkJJ3Okl3fM6aiNfvs2GP2fZBKHYTZOoh6CWaHhWCKJCjHk/SS3iRZG0OB/TFtT/yJ49PC7rLQmgYjTX7K/+33r//AeGXaWunE2bDUcUM6dIy3cGQT2nctBelJnuXMN9pvYVkoWs5aVwcPc2yxIUpXmhel0JLggEEkv7GjIgD5J7Vl3zTAxXAIQ43+zDCzQEIPELCJhJD9p4MOmD2WmfinH2PqTrchVC1vXYyQ//lwVorG5inzwltJzgdvw0CRwelUszl/naNOet6HFGfM3R3Op/jPdFVzckxYeEClT3UI+4rV3x0V7wlwNW+XXSK2vvwI2zoNs/0+3lZgsjHbPSJHdLaUqMyhNDj6+XtXUmy7C2AZ9j",
+    "size": 321706
+  }
+}
