@@ -1,13 +1,13 @@
 {
-  "version": "1.3.1",
-  "notes": "• 채널을 누르면 크롬이 맨 뒤로 가던 문제 수정\n• 서버 자동 배정 중 '인증 실패'로 멈추던 문제 수정\n  (거절하는 서버만 다른 서버로 자동 교체)\n• IP 확인을 크롬과 같은 방식으로",
+  "version": "1.4.0",
+  "notes": "• 채널마다 고유 색 — 크롬 창도 같은 색으로 칠해져서 어느 채널인지 바로 구분\n• 크롬 프로필 이름이 채널 이름으로\n• 채널마다 로그인된 구글 계정(이메일) 표시\n• NordVPN 확장은 '사용 안 함'으로 꺼 두면 알림 없음",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.3.1.zip",
-    "sha256": "f34775ae5a579b849fea79f90936d4f7ba34b8a76abf358ad53b3921428010e1"
+    "file": "app-1.4.0.zip",
+    "sha256": "29526630fad79f00c82679fcb76b759ed8f218d83b24060f9727f6fcca7706c6"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.3.1.exe",
-    "mac": "installers/ChannelManager-mac-1.3.1.zip"
+    "win": "installers/ChannelManager-Setup-1.4.0.exe",
+    "mac": "installers/ChannelManager-mac-1.4.0.zip"
   }
 }
