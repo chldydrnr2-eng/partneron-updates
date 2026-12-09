@@ -1,13 +1,13 @@
 {
-  "version": "1.8.2",
-  "notes": "• 누른 창이 맨 앞: 채널 매니저를 누르면 '항상 위' 게임 창보다도 앞에, 게임을 누르면 게임이 앞에\n• 1.8.1의 '자동으로 되찾기'는 없앴어요 (억지로 앞으로 끌어오지 않음)",
+  "version": "1.9.0",
+  "notes": "• Claude Code·agy에서 'cmgr' 명령으로 채널별 유튜브 업로드 (그 채널 IP·로그인 그대로)\n• 업로드 진행 상황이 아래 상태 줄에 표시돼요\n• 누른 창이 맨 앞 (1.8.2) 포함",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.8.2.zip",
-    "sha256": "409fa5097ed76b51cb9255ef2a543c8ea836f81d177e36be527d6756a993783f"
+    "file": "app-1.9.0.zip",
+    "sha256": "d0badb0afc77c6c9b75bf3748970ac8b700363e015c9b2da1c55af8026c7b353"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.8.2.exe",
-    "mac": "installers/ChannelManager-mac-1.8.2.zip"
+    "win": "installers/ChannelManager-Setup-1.9.0.exe",
+    "mac": "installers/ChannelManager-mac-1.9.0.zip"
   }
 }
