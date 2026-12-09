@@ -1,13 +1,13 @@
 {
-  "version": "1.5.1",
-  "notes": "• 채널 크롬 창이 늦게 뜨거나 안 뜨던 문제 수정\n  (큰 프로필도 창이 뜰 때까지 기다리고, 중복 실행 안 함)\n• 프로그램이 PC를 덜 쓰도록 가볍게",
+  "version": "1.6.0",
+  "notes": "• 채널 크롬이 작업표시줄·Alt+Tab에 안 뜨게 (작업표시줄엔 채널 매니저 하나만)\n• NordVPN 확장이 IP를 덮어쓰는 채널을 빨간색으로 표시\n• [NordVPN 확장 끄기] 버튼 — 누르면 그 채널 크롬에 확장 관리 화면이 열림",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.5.1.zip",
-    "sha256": "7285a2f122a783577ba302d60cc69c23b45495409cb0b7012d5d233e0947fa18"
+    "file": "app-1.6.0.zip",
+    "sha256": "52c2c99ea6efa6a4ed214803bac76152655ae75630c059c3c57776ef22eb4151"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.5.1.exe",
-    "mac": "installers/ChannelManager-mac-1.5.1.zip"
+    "win": "installers/ChannelManager-Setup-1.6.0.exe",
+    "mac": "installers/ChannelManager-mac-1.6.0.zip"
   }
 }
