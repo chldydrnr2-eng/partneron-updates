@@ -1,13 +1,13 @@
 {
-  "version": "1.7.0",
-  "notes": "• 채널 크롬을 프로그램 창 안에 직접 붙임 (앞으로 띄우기 실패로 안 보이던 문제 해결)\n• 창 이동·크기 변경·최소화에 크롬이 자동으로 따라옴, 작업표시줄에 안 뜸\n• NordVPN 확장은 '연결돼서 IP를 덮어쓸 때만' 알림",
+  "version": "1.7.1",
+  "notes": "• 크롬 안을 클릭하면 프로그램 창이 뒤로 가던 문제 수정\n• 최대화 버튼을 눌러도 크롬이 사라지지 않게 (자동으로 제자리)\n• 숨겨 둔 채널 크롬도 느려지지 않게 — 볼케이노 킷 자동 업로드가 계속 돌도록",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.7.0.zip",
-    "sha256": "b63d4608f922d796308c05d4599d952b5104d3c872a86fffebae3d935fee6200"
+    "file": "app-1.7.1.zip",
+    "sha256": "a42e5f5e408f66cc39f3befe7bdaf282a820748e2075d1b80b086283841091b9"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.7.0.exe",
-    "mac": "installers/ChannelManager-mac-1.7.0.zip"
+    "win": "installers/ChannelManager-Setup-1.7.1.exe",
+    "mac": "installers/ChannelManager-mac-1.7.1.zip"
   }
 }
