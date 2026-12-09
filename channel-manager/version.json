@@ -1,13 +1,13 @@
 {
-  "version": "1.10.2",
-  "notes": "• 크롬이 켜질 때 한꺼번에 몰리는 연결을 NordVPN 쪽으론 천천히 흘려 보내 차단 방지\n• 일부 서버의 보조 확인 거절을 '인증 실패'로 잘못 판단하던 문제 수정\n• NordVPN이 거절한 이유와 분당 연결 수를 기록\n• 업로드가 게시 단계에서 막히면 화면 내용·사진을 남기고 이유를 알려 줌",
+  "version": "1.11.0",
+  "notes": "• NordVPN은 한 번에 채널 하나만 연결 (기본) — 업로드 명령이 온 채널만 연결하고 끝나면 바로 끊음\n• 업로드 명령이 여러 개 오면 순서대로 하나씩 처리\n• 전체 IP 점검도 서버를 하나씩 천천히 확인\n• 설정 → 옵션에서 동시 연결 수(1~8) 바꿀 수 있음",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.10.2.zip",
-    "sha256": "534e7c448ffc7af610cd4f8a574b48d5faf632b42811ab68a038e556765164df"
+    "file": "app-1.11.0.zip",
+    "sha256": "ccab99558440597ff48a8faba6dd9ccf4d6ea7cb8eea220c7f8e941f7ab6f9fc"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.10.2.exe",
-    "mac": "installers/ChannelManager-mac-1.10.2.zip"
+    "win": "installers/ChannelManager-Setup-1.11.0.exe",
+    "mac": "installers/ChannelManager-mac-1.11.0.zip"
   }
 }
