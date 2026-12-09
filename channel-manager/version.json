@@ -1,0 +1,13 @@
+{
+  "version": "1.2.0",
+  "notes": "• 새 디자인(다크 네이비 탭 바, 카드형 설정 창)\n• 프로그램 안 업데이트 기능\n• NordVPN 서버 인증서 오류 수정",
+  "min_python": "3.12.0",
+  "app": {
+    "file": "app-1.2.0.zip",
+    "sha256": "46ccc18351bff75864408ede48672e9157ed99408e31dd5aa5468b5d809ffae6"
+  },
+  "installer": {
+    "win": "installers/ChannelManager-Setup-1.2.0.exe",
+    "mac": "installers/ChannelManager-mac-1.2.0.zip"
+  }
+}
