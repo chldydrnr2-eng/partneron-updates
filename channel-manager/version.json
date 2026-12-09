@@ -1,13 +1,13 @@
 {
-  "version": "1.8.0",
-  "notes": "• 채널 크롬에서 키보드·한글 입력이 다시 돼요\n• 프로그램을 눌러도 크롬이 뒤로 숨지 않아요 (크롬이 항상 프로그램 창 위에 붙어 있음)\n• 최소화·최대화·창 옮기기를 해도 크롬이 같이 따라와요\n• 작업표시줄에 채널 크롬이 따로 뜨지 않아요",
+  "version": "1.8.1",
+  "notes": "• 다른 프로그램(게임·런처 등)이 저절로 맨 앞을 가져가면 채널 매니저가 바로 되찾아요\n• 채널 크롬 키보드·한글 입력, 소속 창 방식(1.8.0) 포함",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.8.0.zip",
-    "sha256": "ee5324dd1c6320afb9d6a713701490cdbf020016fb754317939c4dc4109a2fe0"
+    "file": "app-1.8.1.zip",
+    "sha256": "631928d621b36725486607d7785bea9732e16a97390a0ddde0de831aa8901b2f"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.8.0.exe",
-    "mac": "installers/ChannelManager-mac-1.8.0.zip"
+    "win": "installers/ChannelManager-Setup-1.8.1.exe",
+    "mac": "installers/ChannelManager-mac-1.8.1.zip"
   }
 }
