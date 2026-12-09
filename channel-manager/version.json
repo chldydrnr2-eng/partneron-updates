@@ -1,13 +1,13 @@
 {
-  "version": "1.9.2",
-  "notes": "• 서버 한 곳이 접속을 거절하면(NordVPN 인증 실패) 그 채널만 다른 한국 서버로 자동 교체\n• 크롬 로그인 풀림 수정(1.9.1) 포함",
+  "version": "1.9.3",
+  "notes": "• NordVPN이 전부 거절할 때 서버를 바꾸지 않고 2·5·10·15·30분 간격으로 자동 재연결\n• 접속 거절 시 한 번 자동 재시도, 직후엔 잠깐 쉬어서 차단이 길어지지 않게\n• 오류는 대화상자 대신 프로그램 안 알림 띠로 (대화상자가 크롬 뒤에 숨어 멈추던 문제 해결)\n• 채널 전환 때 깜빡임 줄임, 숨은 채널 크롬이 띄우는 창 자동 정리",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.9.2.zip",
-    "sha256": "9b4c086d13edb784ba49a594266efa791d69f6cc60f759f5d4eef24db76dc8d5"
+    "file": "app-1.9.3.zip",
+    "sha256": "b9372f9a6dc7b24edaeda7c3729176202771c159e3814d7998d2847a8e547fe6"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.9.2.exe",
-    "mac": "installers/ChannelManager-mac-1.9.2.zip"
+    "win": "installers/ChannelManager-Setup-1.9.3.exe",
+    "mac": "installers/ChannelManager-mac-1.9.3.zip"
   }
 }
