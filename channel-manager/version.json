@@ -1,13 +1,13 @@
 {
-  "version": "1.7.1",
-  "notes": "• 크롬 안을 클릭하면 프로그램 창이 뒤로 가던 문제 수정\n• 최대화 버튼을 눌러도 크롬이 사라지지 않게 (자동으로 제자리)\n• 숨겨 둔 채널 크롬도 느려지지 않게 — 볼케이노 킷 자동 업로드가 계속 돌도록",
+  "version": "1.8.0",
+  "notes": "• 채널 크롬에서 키보드·한글 입력이 다시 돼요\n• 프로그램을 눌러도 크롬이 뒤로 숨지 않아요 (크롬이 항상 프로그램 창 위에 붙어 있음)\n• 최소화·최대화·창 옮기기를 해도 크롬이 같이 따라와요\n• 작업표시줄에 채널 크롬이 따로 뜨지 않아요",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.7.1.zip",
-    "sha256": "a42e5f5e408f66cc39f3befe7bdaf282a820748e2075d1b80b086283841091b9"
+    "file": "app-1.8.0.zip",
+    "sha256": "ee5324dd1c6320afb9d6a713701490cdbf020016fb754317939c4dc4109a2fe0"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.7.1.exe",
-    "mac": "installers/ChannelManager-mac-1.7.1.zip"
+    "win": "installers/ChannelManager-Setup-1.8.0.exe",
+    "mac": "installers/ChannelManager-mac-1.8.0.zip"
   }
 }
