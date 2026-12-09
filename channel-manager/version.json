@@ -1,13 +1,13 @@
 {
-  "version": "1.11.0",
-  "notes": "• NordVPN은 한 번에 채널 하나만 연결 (기본) — 업로드 명령이 온 채널만 연결하고 끝나면 바로 끊음\n• 업로드 명령이 여러 개 오면 순서대로 하나씩 처리\n• 전체 IP 점검도 서버를 하나씩 천천히 확인\n• 설정 → 옵션에서 동시 연결 수(1~8) 바꿀 수 있음",
+  "version": "1.12.0",
+  "notes": "• NordVPN 동시 서버 한도(계정당 10곳 안팎) 관리: 최근 10분 안에 쓴 서버를 기억하고 한도(기본 8곳)를 넘기지 않음\n• 한도가 차면 거절당하며 두드리지 않고 자리가 날 때까지 기다렸다 자동 연결 (업로드도 기다렸다 진행)\n• 거절됐다고 서버를 바꾸지 않음 — 진짜 고장난 서버만 확인 후 교체\n• 설정 → 옵션에서 서버 수 한도 조절",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.11.0.zip",
-    "sha256": "ccab99558440597ff48a8faba6dd9ccf4d6ea7cb8eea220c7f8e941f7ab6f9fc"
+    "file": "app-1.12.0.zip",
+    "sha256": "092d33efcae74df2838324fd98d0c47aa2a95fa7bd517fac252ac72f0ff711fc"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.11.0.exe",
-    "mac": "installers/ChannelManager-mac-1.11.0.zip"
+    "win": "installers/ChannelManager-Setup-1.12.0.exe",
+    "mac": "installers/ChannelManager-mac-1.12.0.zip"
   }
 }
