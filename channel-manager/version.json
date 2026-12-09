@@ -1,13 +1,13 @@
 {
-  "version": "1.5.0",
-  "notes": "• 기존 크롬 프로필을 한 번에 가져오기 (채널 이름 = 프로필 이름)\n• 평소 쓰는 크롬이 열려 있으면 닫고 가져온 뒤 다시 열어 줌\n• 채널을 눌러도 크롬이 안 뜨던 문제 수정 (창이 없으면 새 창 열기)",
+  "version": "1.5.1",
+  "notes": "• 채널 크롬 창이 늦게 뜨거나 안 뜨던 문제 수정\n  (큰 프로필도 창이 뜰 때까지 기다리고, 중복 실행 안 함)\n• 프로그램이 PC를 덜 쓰도록 가볍게",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.5.0.zip",
-    "sha256": "505d31705ff6729f98347844cf9222d4748477c2fc83aa0a35ade066be8bee9d"
+    "file": "app-1.5.1.zip",
+    "sha256": "7285a2f122a783577ba302d60cc69c23b45495409cb0b7012d5d233e0947fa18"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.5.0.exe",
-    "mac": "installers/ChannelManager-mac-1.5.0.zip"
+    "win": "installers/ChannelManager-Setup-1.5.1.exe",
+    "mac": "installers/ChannelManager-mac-1.5.1.zip"
   }
 }
