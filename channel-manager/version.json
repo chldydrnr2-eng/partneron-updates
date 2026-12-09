@@ -1,13 +1,13 @@
 {
-  "version": "1.4.0",
-  "notes": "• 채널마다 고유 색 — 크롬 창도 같은 색으로 칠해져서 어느 채널인지 바로 구분\n• 크롬 프로필 이름이 채널 이름으로\n• 채널마다 로그인된 구글 계정(이메일) 표시\n• NordVPN 확장은 '사용 안 함'으로 꺼 두면 알림 없음",
+  "version": "1.5.0",
+  "notes": "• 기존 크롬 프로필을 한 번에 가져오기 (채널 이름 = 프로필 이름)\n• 평소 쓰는 크롬이 열려 있으면 닫고 가져온 뒤 다시 열어 줌\n• 채널을 눌러도 크롬이 안 뜨던 문제 수정 (창이 없으면 새 창 열기)",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.4.0.zip",
-    "sha256": "29526630fad79f00c82679fcb76b759ed8f218d83b24060f9727f6fcca7706c6"
+    "file": "app-1.5.0.zip",
+    "sha256": "505d31705ff6729f98347844cf9222d4748477c2fc83aa0a35ade066be8bee9d"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.4.0.exe",
-    "mac": "installers/ChannelManager-mac-1.4.0.zip"
+    "win": "installers/ChannelManager-Setup-1.5.0.exe",
+    "mac": "installers/ChannelManager-mac-1.5.0.zip"
   }
 }
