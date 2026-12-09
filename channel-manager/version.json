@@ -1,13 +1,13 @@
 {
-  "version": "1.10.1",
-  "notes": "• cmgr upload ... --close : 업로드가 끝나면 그 채널 크롬을 자동으로 닫음\n• cmgr close <채널> : 채널 크롬 닫기",
+  "version": "1.10.2",
+  "notes": "• 크롬이 켜질 때 한꺼번에 몰리는 연결을 NordVPN 쪽으론 천천히 흘려 보내 차단 방지\n• 일부 서버의 보조 확인 거절을 '인증 실패'로 잘못 판단하던 문제 수정\n• NordVPN이 거절한 이유와 분당 연결 수를 기록\n• 업로드가 게시 단계에서 막히면 화면 내용·사진을 남기고 이유를 알려 줌",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.10.1.zip",
-    "sha256": "21c5580d0b646dde2aa7f856c015c109e687941667cab86bc4405d6f82d54196"
+    "file": "app-1.10.2.zip",
+    "sha256": "534e7c448ffc7af610cd4f8a574b48d5faf632b42811ab68a038e556765164df"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.10.1.exe",
-    "mac": "installers/ChannelManager-mac-1.10.1.zip"
+    "win": "installers/ChannelManager-Setup-1.10.2.exe",
+    "mac": "installers/ChannelManager-mac-1.10.2.zip"
   }
 }
