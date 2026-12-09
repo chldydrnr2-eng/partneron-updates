@@ -1,13 +1,13 @@
 {
-  "version": "1.8.1",
-  "notes": "• 다른 프로그램(게임·런처 등)이 저절로 맨 앞을 가져가면 채널 매니저가 바로 되찾아요\n• 채널 크롬 키보드·한글 입력, 소속 창 방식(1.8.0) 포함",
+  "version": "1.8.2",
+  "notes": "• 누른 창이 맨 앞: 채널 매니저를 누르면 '항상 위' 게임 창보다도 앞에, 게임을 누르면 게임이 앞에\n• 1.8.1의 '자동으로 되찾기'는 없앴어요 (억지로 앞으로 끌어오지 않음)",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.8.1.zip",
-    "sha256": "631928d621b36725486607d7785bea9732e16a97390a0ddde0de831aa8901b2f"
+    "file": "app-1.8.2.zip",
+    "sha256": "409fa5097ed76b51cb9255ef2a543c8ea836f81d177e36be527d6756a993783f"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.8.1.exe",
-    "mac": "installers/ChannelManager-mac-1.8.1.zip"
+    "win": "installers/ChannelManager-Setup-1.8.2.exe",
+    "mac": "installers/ChannelManager-mac-1.8.2.zip"
   }
 }
