@@ -1,13 +1,13 @@
 {
-  "version": "1.9.1",
-  "notes": "• 채널 크롬의 크롬 로그인이 풀리던 문제 수정 (크롬 설정 파일을 더 이상 건드리지 않음)\n• 업데이트 후 풀린 채널은 크롬 오른쪽 위 'Chrome에 로그인하시겠습니까?'에서 한 번만 다시 로그인해 주세요",
+  "version": "1.9.2",
+  "notes": "• 서버 한 곳이 접속을 거절하면(NordVPN 인증 실패) 그 채널만 다른 한국 서버로 자동 교체\n• 크롬 로그인 풀림 수정(1.9.1) 포함",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.9.1.zip",
-    "sha256": "ca198b36847506cc9689a8cfcfab4d3bb9d7bb106c070bf6c8cb3936e8274b58"
+    "file": "app-1.9.2.zip",
+    "sha256": "9b4c086d13edb784ba49a594266efa791d69f6cc60f759f5d4eef24db76dc8d5"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.9.1.exe",
-    "mac": "installers/ChannelManager-mac-1.9.1.zip"
+    "win": "installers/ChannelManager-Setup-1.9.2.exe",
+    "mac": "installers/ChannelManager-mac-1.9.2.zip"
   }
 }
