@@ -1,13 +1,13 @@
 {
-  "version": "1.9.3",
-  "notes": "• NordVPN이 전부 거절할 때 서버를 바꾸지 않고 2·5·10·15·30분 간격으로 자동 재연결\n• 접속 거절 시 한 번 자동 재시도, 직후엔 잠깐 쉬어서 차단이 길어지지 않게\n• 오류는 대화상자 대신 프로그램 안 알림 띠로 (대화상자가 크롬 뒤에 숨어 멈추던 문제 해결)\n• 채널 전환 때 깜빡임 줄임, 숨은 채널 크롬이 띄우는 창 자동 정리",
+  "version": "1.10.0",
+  "notes": "• 쓸 때만 연결: 보고 있는 채널과 업로드 중인 채널만 NordVPN에 연결 (동시 접속 10개 한도 때문에 막히던 문제 해결)\n• 다른 채널로 옮겨도 90초는 연결 유지, 다시 누르면 바로 연결되고 오류 난 탭은 자동 새로 고침\n• 볼케이노 킷 자동 업로드 채널은 오른쪽 클릭 → '항상 연결'",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.9.3.zip",
-    "sha256": "b9372f9a6dc7b24edaeda7c3729176202771c159e3814d7998d2847a8e547fe6"
+    "file": "app-1.10.0.zip",
+    "sha256": "ee65a9ded26ee7d98115bbb8e2eaa5bbb4cf3382d2031531e64981626d48a4e9"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.9.3.exe",
-    "mac": "installers/ChannelManager-mac-1.9.3.zip"
+    "win": "installers/ChannelManager-Setup-1.10.0.exe",
+    "mac": "installers/ChannelManager-mac-1.10.0.zip"
   }
 }
