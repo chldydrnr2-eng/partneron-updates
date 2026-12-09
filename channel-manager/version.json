@@ -1,13 +1,13 @@
 {
-  "version": "1.12.1",
-  "notes": "• --close: 업로드가 실패해도 그 채널 크롬을 닫음 (업로드 중 '나가시겠습니까?' 창이 떠도 강제로 닫음)\n• 예약 날짜·시간 칸이 늦게 떠도 기다렸다 입력\n• 업로드 실패 시 화면 내용과 사진을 남김\n• 쓰는 채널의 IP가 '미확인'이면 자동으로 확인 (NordVPN 자리 추가로 안 씀)\n• 업로드 후 영상 링크를 더 확실하게 가져옴",
+  "version": "1.12.2",
+  "notes": "• 업로드 요청이 여러 개 오면 들어온 순서대로 하나씩 (같은 채널에 두 번 와도 줄 서서 대기)\n• 대기 중이면 '앞에 N개 대기 중'으로 알려 줌",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.12.1.zip",
-    "sha256": "74bf850f0a66c1c6c22f3aace7dec50af3e3f021b0f88c89f4599a6d869574ff"
+    "file": "app-1.12.2.zip",
+    "sha256": "04f3027024920c349d66d02af152f3ec9399d91e0fd2ebf00eca207d6ef0aecc"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.12.1.exe",
-    "mac": "installers/ChannelManager-mac-1.12.1.zip"
+    "win": "installers/ChannelManager-Setup-1.12.2.exe",
+    "mac": "installers/ChannelManager-mac-1.12.2.zip"
   }
 }
