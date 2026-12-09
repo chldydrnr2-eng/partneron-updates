@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0",
-  "notes": "• Claude Code·agy에서 'cmgr' 명령으로 채널별 유튜브 업로드 (그 채널 IP·로그인 그대로)\n• 업로드 진행 상황이 아래 상태 줄에 표시돼요\n• 누른 창이 맨 앞 (1.8.2) 포함",
+  "version": "1.9.1",
+  "notes": "• 채널 크롬의 크롬 로그인이 풀리던 문제 수정 (크롬 설정 파일을 더 이상 건드리지 않음)\n• 업데이트 후 풀린 채널은 크롬 오른쪽 위 'Chrome에 로그인하시겠습니까?'에서 한 번만 다시 로그인해 주세요",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.9.0.zip",
-    "sha256": "d0badb0afc77c6c9b75bf3748970ac8b700363e015c9b2da1c55af8026c7b353"
+    "file": "app-1.9.1.zip",
+    "sha256": "ca198b36847506cc9689a8cfcfab4d3bb9d7bb106c070bf6c8cb3936e8274b58"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.9.0.exe",
-    "mac": "installers/ChannelManager-mac-1.9.0.zip"
+    "win": "installers/ChannelManager-Setup-1.9.1.exe",
+    "mac": "installers/ChannelManager-mac-1.9.1.zip"
   }
 }
