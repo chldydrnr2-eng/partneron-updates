@@ -1,13 +1,13 @@
 {
-  "version": "1.6.1",
-  "notes": "• [NordVPN 확장 끄기] 버튼이 반응 없던 문제 수정\n  (그 채널 크롬에 새 탭을 열고 확장 관리 화면을 직접 띄움)\n• 로그에 의미 없는 연결 끊김 기록이 쌓이지 않게",
+  "version": "1.7.0",
+  "notes": "• 채널 크롬을 프로그램 창 안에 직접 붙임 (앞으로 띄우기 실패로 안 보이던 문제 해결)\n• 창 이동·크기 변경·최소화에 크롬이 자동으로 따라옴, 작업표시줄에 안 뜸\n• NordVPN 확장은 '연결돼서 IP를 덮어쓸 때만' 알림",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.6.1.zip",
-    "sha256": "586bcf9eaa0463252b3ac9784553283e2a11f40b9b849a30fbf8a2fa6b55edc1"
+    "file": "app-1.7.0.zip",
+    "sha256": "b63d4608f922d796308c05d4599d952b5104d3c872a86fffebae3d935fee6200"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.6.1.exe",
-    "mac": "installers/ChannelManager-mac-1.6.1.zip"
+    "win": "installers/ChannelManager-Setup-1.7.0.exe",
+    "mac": "installers/ChannelManager-mac-1.7.0.zip"
   }
 }
