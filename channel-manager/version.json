@@ -1,13 +1,13 @@
 {
-  "version": "1.15.0",
-  "notes": "• 영상·이미지 생성 계정 돌려 쓰기: cmgr gen → Flow 전용 계정(할말은한다)부터, 막히면 cmgr gen-blocked → 다음 계정(제미나이)으로 하나씩\n• 설정 ③에서 계정 순서·도구(Flow/제미나이)·넣기/빼기·막힘 풀기",
+  "version": "1.15.1",
+  "notes": "• 생성 계정이 막혔을 때 쉬는 시간을 막힘 종류에 맞춰 자동으로 정해요: 하루 한도 → 다음 날 오후 5시(여름 4시), 잠깐 막힘 → 30분(반복되면 늘어남), 크레딧 소진 → 다음 달, 모르면 3시간\n• 막혔던 앞 순서 계정(Flow)이 풀리면 다음 생성부터 자동으로 다시 그 계정을 써요(생성 도중엔 바꾸지 않음)\n• 설정 ③에 막힘 종류와 풀리는 시각 표시",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.15.0.zip",
-    "sha256": "29c97d204b4962ead49e6c8fde3a39ae191d9dc6cdb3f4f3f93e40c1378b2457"
+    "file": "app-1.15.1.zip",
+    "sha256": "ce04a241974e86c927fa60880137e2d2c5b09182874b97a324cfbdd538619674"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.15.0.exe",
-    "mac": "installers/ChannelManager-mac-1.15.0.zip"
+    "win": "installers/ChannelManager-Setup-1.15.1.exe",
+    "mac": "installers/ChannelManager-mac-1.15.1.zip"
   }
 }
