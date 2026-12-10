@@ -1,13 +1,13 @@
 {
-  "version": "1.17.0",
-  "notes": "• '📌 맨 위 고정' 버튼 추가(화면 오른쪽 위): 켜면 채널 매니저와 채널 창이 다른 어떤 창보다 항상 위에 있어요. 다시 누르면 해제\n• 고정 상태는 다음에 켤 때도 유지",
+  "version": "1.17.1",
+  "notes": "• 창 순서를 보통 윈도우 창처럼: 작업표시줄이나 채널 매니저를 누르면 맨 앞, 다른 창을 누르면 뒤로(채널 창도 함께). 채널 매니저가 창 순서를 억지로 바꾸지 않음\n• '항상 위' 게임 창 위에 두고 싶을 때만 '📌 맨 위 고정'을 켜세요",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.17.0.zip",
-    "sha256": "98c090da4cea3ba572dbc7bd58e4e765d7a9824a89fdcea05782a83a1db20c9f"
+    "file": "app-1.17.1.zip",
+    "sha256": "01e9554635ce1b3c51849bc05870e2ae691427b355c0bcf6b86961c2493e5db8"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.17.0.exe",
-    "mac": "installers/ChannelManager-mac-1.17.0.zip"
+    "win": "installers/ChannelManager-Setup-1.17.1.exe",
+    "mac": "installers/ChannelManager-mac-1.17.1.zip"
   }
 }
