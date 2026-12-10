@@ -1,13 +1,13 @@
 {
-  "version": "1.16.5",
-  "notes": "• 멀티로그인 채널을 눌렀는데 예전 크롬이 열리던 문제 수정(예전 크롬은 숨겨 두고 멀티로그인 프로필을 엶)\n• 업로드 중 멀티로그인 프로그램 창이 저절로 앞으로 나와 채널 매니저를 가리던 문제 수정(마우스로 누르지 않았는데 나오면 내림)\n• 브라우저가 자리 맞추기를 계속 거부하면 잠깐 손 뗌(창 깜빡임 방지)\n• 채널 매니저 창이 최소화되면 원인을 기록",
+  "version": "1.16.6",
+  "notes": "• 작업표시줄에서 채널 매니저를 눌러 띄운 직후 한 번 더 눌려 최소화되면 바로 되살림\n• 멀티로그인에서 지운(휴지통) 프로필을 쓰려다 업로드가 실패하던 문제 수정 → 이름으로 다시 찾거나 새로 만들어 이어서 진행",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.5.zip",
-    "sha256": "e943489b27a494feb0a44d0fdc025daf0358d07105b5bd9d5d1d992175a3d511"
+    "file": "app-1.16.6.zip",
+    "sha256": "96531591cbeeabe95e94fe0408c38c04e3c17585a81fdb62f9a542aeed7b7c0e"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.5.exe",
-    "mac": "installers/ChannelManager-mac-1.16.5.zip"
+    "win": "installers/ChannelManager-Setup-1.16.6.exe",
+    "mac": "installers/ChannelManager-mac-1.16.6.zip"
   }
 }
