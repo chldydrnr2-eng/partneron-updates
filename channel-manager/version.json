@@ -1,13 +1,13 @@
 {
-  "version": "1.16.4",
-  "notes": "• 멀티로그인 프로필을 켠 직후 멀티로그인 프로그램 창이 저절로 앞으로 튀어나와 채널 창을 가리던 문제 수정(저절로 나오면 내려 줌)\n• 채널 창을 보여 주기 전에 숨겨지던 경우 수정\n• 멀티로그인 프로그램이 꺼져 있으면 최소화된 채로 자동 실행\n• 프로필 이름 띄어쓰기가 달라도 같은 채널로 찾음",
+  "version": "1.16.5",
+  "notes": "• 멀티로그인 채널을 눌렀는데 예전 크롬이 열리던 문제 수정(예전 크롬은 숨겨 두고 멀티로그인 프로필을 엶)\n• 업로드 중 멀티로그인 프로그램 창이 저절로 앞으로 나와 채널 매니저를 가리던 문제 수정(마우스로 누르지 않았는데 나오면 내림)\n• 브라우저가 자리 맞추기를 계속 거부하면 잠깐 손 뗌(창 깜빡임 방지)\n• 채널 매니저 창이 최소화되면 원인을 기록",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.4.zip",
-    "sha256": "a7e5a9c793db87783b2de35c56a91186567666541b82d67a4280de09ad839334"
+    "file": "app-1.16.5.zip",
+    "sha256": "e943489b27a494feb0a44d0fdc025daf0358d07105b5bd9d5d1d992175a3d511"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.4.exe",
-    "mac": "installers/ChannelManager-mac-1.16.4.zip"
+    "win": "installers/ChannelManager-Setup-1.16.5.exe",
+    "mac": "installers/ChannelManager-mac-1.16.5.zip"
   }
 }
