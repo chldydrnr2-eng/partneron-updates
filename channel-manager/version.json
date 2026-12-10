@@ -1,13 +1,13 @@
 {
-  "version": "1.15.3",
-  "notes": "• 수익 창출 채널 업로드 지원: '수익 창출' 단계는 켜기로, '광고 적합성' 단계는 '해당 사항 없음'으로 제출(cmgr --monetize / --ad-rating으로 바꿀 수 있음)\n• 영어 스튜디오 화면과 새 '공개 상태' 화면에서도 공개/예약 선택\n• 저작권 확인 중(Checking)이면 기다리지 않고 바로 게시\n• 빌린 크롬 감시가 스튜디오 '콘텐츠 목록'까지 닫던 문제 수정(업로드 창만 닫음), 같은 알림 반복 안 함\n• 주의 알림은 30초 뒤 저절로 사라짐",
+  "version": "1.16.0",
+  "notes": "• 멀티로그인 연결: 설정 ⑤에 멀티로그인 API 토큰을 넣으면, 채널을 누를 때 그 채널의 멀티로그인 프로필이 열려요(채널마다 기기 지문 분리)\n• 프로필이 없는 채널은 자동으로 만들고 프록시(127.0.0.1:채널 포트)도 자동으로 넣어요\n• GPT 업로드(cmgr upload)·생성(gen)·빌려주기(browser)도 멀티로그인 프로필로 동작\n• 멀티로그인 프로그램이 꺼져 있으면 켜 보고, 안 되면 알려 줌",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.15.3.zip",
-    "sha256": "13b52d0826b2ac43ff899110935a2b7abf44204d4f0a71b316c735d28130ebc6"
+    "file": "app-1.16.0.zip",
+    "sha256": "73d3a13e9d74cace1576f547335297095f1a02a6756d75a0f5016849932cc610"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.15.3.exe",
-    "mac": "installers/ChannelManager-mac-1.15.3.zip"
+    "win": "installers/ChannelManager-Setup-1.16.0.exe",
+    "mac": "installers/ChannelManager-mac-1.16.0.zip"
   }
 }
