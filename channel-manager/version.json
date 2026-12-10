@@ -1,13 +1,13 @@
 {
-  "version": "1.16.7",
-  "notes": "• 멀티로그인 창이 채널 매니저 자리 크기를 거부할 때(지문용 화면 크기 제한) 계속 다투며 창이 밀리던 문제 수정 → 받아들인 크기로 인정\n• 멀티로그인 창 중 진짜 브라우저 창을 정확히 골라 붙임\n• 채널 매니저를 누르면 보고 있는 채널 창도 같이 앞으로",
+  "version": "1.16.8",
+  "notes": "• GPT 업로드·빌려주기로 뒤에서 켠 채널 브라우저가 앞으로 튀어나와 지금 쓰던 창을 뒤로 밀던 문제 수정(숨기고 쓰던 창으로 되돌림)\n• GPT가 '보여 줘(--show)'로 채널을 열어도 지금 쓰는 창을 뺏지 않음\n• 작업표시줄로 최소화할 때 다시 띄우던 동작 제거(일부러 내릴 때 방해됨)",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.7.zip",
-    "sha256": "3384cab749fe2018ba0027747a91a36967a2cef8e2ca476ff77bfc532fe036b3"
+    "file": "app-1.16.8.zip",
+    "sha256": "e23bb646b6a683a5edba32dd9a0418bea852a465ca26bce12be8cbdd96dc9556"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.7.exe",
-    "mac": "installers/ChannelManager-mac-1.16.7.zip"
+    "win": "installers/ChannelManager-Setup-1.16.8.exe",
+    "mac": "installers/ChannelManager-mac-1.16.8.zip"
   }
 }
