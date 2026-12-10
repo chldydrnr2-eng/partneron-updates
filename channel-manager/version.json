@@ -1,13 +1,13 @@
 {
-  "version": "1.17.3",
-  "notes": "• 채널 매니저를 작업표시줄로 다시 띄웠을 때 채널 창(멀티로그인·크롬)이 같이 안 돌아와서 빈 화면처럼 보이던 문제 수정",
+  "version": "1.17.4",
+  "notes": "• 작업표시줄로 채널 매니저를 띄웠는데 다른 프로그램 창이 계속 위를 덮어 안 올라오던 문제 수정: 채널 매니저가 앞(활성)인 동안 덮는 창이 있으면 그 위로 올림(그 창이 '항상 위'면 채널 매니저도 잠깐 '항상 위', 다른 창을 누르면 풀림)\n• 어떤 프로그램이 덮었는지 기록",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.17.3.zip",
-    "sha256": "2336fcb9edec5d1f0b6b0983b921cba3e8e8e204ad62e68801710ad339d9242e"
+    "file": "app-1.17.4.zip",
+    "sha256": "e6680eb31da76eb9d6cc2ac60395327f3014a9cced5d7944c7af6ecca70b2d9b"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.17.3.exe",
-    "mac": "installers/ChannelManager-mac-1.17.3.zip"
+    "win": "installers/ChannelManager-Setup-1.17.4.exe",
+    "mac": "installers/ChannelManager-mac-1.17.4.zip"
   }
 }
