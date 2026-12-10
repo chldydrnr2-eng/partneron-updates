@@ -1,13 +1,13 @@
 {
-  "version": "1.15.1",
-  "notes": "• 생성 계정이 막혔을 때 쉬는 시간을 막힘 종류에 맞춰 자동으로 정해요: 하루 한도 → 다음 날 오후 5시(여름 4시), 잠깐 막힘 → 30분(반복되면 늘어남), 크레딧 소진 → 다음 달, 모르면 3시간\n• 막혔던 앞 순서 계정(Flow)이 풀리면 다음 생성부터 자동으로 다시 그 계정을 써요(생성 도중엔 바꾸지 않음)\n• 설정 ③에 막힘 종류와 풀리는 시각 표시",
+  "version": "1.15.2",
+  "notes": "• 예약 업로드가 게시 직전에 실패하던 문제 수정(예약 시간 입력 뒤 누르던 Esc 키가 업로드 창을 닫고 있었음)\n• 올리기 전에 스튜디오에 열린 채널이 맞는지 확인 — 다르면 바꾸고, 못 바꾸면 엉뚱한 채널에 올리지 않고 멈춤\n• 빌려준 크롬(GPT 등)에서 유튜브 업로드 화면을 열면 자동으로 닫음 — 업로드는 cmgr upload로만\n• 채널 크롬의 확인 창(사이트에서 나가시겠습니까 등)이 숨지 않고 작업표시줄·Alt+Tab에 보이게, 알림 띠로도 알림\n• 업로드 중 '나가시겠습니까' 창이 뜨지 않게 처리",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.15.1.zip",
-    "sha256": "ce04a241974e86c927fa60880137e2d2c5b09182874b97a324cfbdd538619674"
+    "file": "app-1.15.2.zip",
+    "sha256": "6b6926dc5ad3da078cc0f306283c1cffac0d0d44a024e846b354028740c4e62d"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.15.1.exe",
-    "mac": "installers/ChannelManager-mac-1.15.1.zip"
+    "win": "installers/ChannelManager-Setup-1.15.2.exe",
+    "mac": "installers/ChannelManager-mac-1.15.2.zip"
   }
 }
