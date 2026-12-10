@@ -1,13 +1,13 @@
 {
-  "version": "1.16.1",
-  "notes": "• 창 순서 개선: '항상 위' 게임 창이 없을 때는 채널 매니저가 보통 창처럼 동작 → 다른 프로그램이 새 창을 열면 그 창이 위에 떠요\n• 채널 매니저가 '항상 위'인 동안 다른 프로그램이 새 창을 띄우면 바로 양보\n• 기록(log)에 다른 프로그램 창 제목은 남기지 않음\n• 멀티로그인 연결(1.16.0) 포함",
+  "version": "1.16.2",
+  "notes": "• 멀티로그인에서 프로필을 직접 켤 때 '프록시 실패'가 나던 문제 수정: 방금 켠 멀티로그인 채널을 가장 먼저 연결\n• 멀티로그인 연결 시 동시 연결 채널 수를 4로(여러 프로필을 같이 켜도 연결을 서로 뺏지 않게)\n• 창 순서 개선·멀티로그인 연결(1.16.0~1.16.1) 포함",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.1.zip",
-    "sha256": "8c848301623dc18f2331ee9e047e53167e1ec9b24374f9ccff10bbca26cd7b4f"
+    "file": "app-1.16.2.zip",
+    "sha256": "1d358c6e5eb6ac5d5cfc7fccc7b31cfeb78dee66336655fdd68b68f3fa62f344"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.1.exe",
-    "mac": "installers/ChannelManager-mac-1.16.1.zip"
+    "win": "installers/ChannelManager-Setup-1.16.2.exe",
+    "mac": "installers/ChannelManager-mac-1.16.2.zip"
   }
 }
