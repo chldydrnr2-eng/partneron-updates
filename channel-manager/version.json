@@ -1,13 +1,13 @@
 {
-  "version": "1.15.2",
-  "notes": "• 예약 업로드가 게시 직전에 실패하던 문제 수정(예약 시간 입력 뒤 누르던 Esc 키가 업로드 창을 닫고 있었음)\n• 올리기 전에 스튜디오에 열린 채널이 맞는지 확인 — 다르면 바꾸고, 못 바꾸면 엉뚱한 채널에 올리지 않고 멈춤\n• 빌려준 크롬(GPT 등)에서 유튜브 업로드 화면을 열면 자동으로 닫음 — 업로드는 cmgr upload로만\n• 채널 크롬의 확인 창(사이트에서 나가시겠습니까 등)이 숨지 않고 작업표시줄·Alt+Tab에 보이게, 알림 띠로도 알림\n• 업로드 중 '나가시겠습니까' 창이 뜨지 않게 처리",
+  "version": "1.15.3",
+  "notes": "• 수익 창출 채널 업로드 지원: '수익 창출' 단계는 켜기로, '광고 적합성' 단계는 '해당 사항 없음'으로 제출(cmgr --monetize / --ad-rating으로 바꿀 수 있음)\n• 영어 스튜디오 화면과 새 '공개 상태' 화면에서도 공개/예약 선택\n• 저작권 확인 중(Checking)이면 기다리지 않고 바로 게시\n• 빌린 크롬 감시가 스튜디오 '콘텐츠 목록'까지 닫던 문제 수정(업로드 창만 닫음), 같은 알림 반복 안 함\n• 주의 알림은 30초 뒤 저절로 사라짐",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.15.2.zip",
-    "sha256": "6b6926dc5ad3da078cc0f306283c1cffac0d0d44a024e846b354028740c4e62d"
+    "file": "app-1.15.3.zip",
+    "sha256": "13b52d0826b2ac43ff899110935a2b7abf44204d4f0a71b316c735d28130ebc6"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.15.2.exe",
-    "mac": "installers/ChannelManager-mac-1.15.2.zip"
+    "win": "installers/ChannelManager-Setup-1.15.3.exe",
+    "mac": "installers/ChannelManager-mac-1.15.3.zip"
   }
 }
