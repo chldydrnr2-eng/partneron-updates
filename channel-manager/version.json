@@ -1,13 +1,13 @@
 {
-  "version": "1.12.2",
-  "notes": "• 업로드 요청이 여러 개 오면 들어온 순서대로 하나씩 (같은 채널에 두 번 와도 줄 서서 대기)\n• 대기 중이면 '앞에 N개 대기 중'으로 알려 줌",
+  "version": "1.13.0",
+  "notes": "• 멀티로그인 연결: 채널 오른쪽 클릭 → '멀티로그인 연결 정보'에서 프록시 값 확인(복사 버튼)\n• 멀티로그인 프로필이 접속하면 그 채널 NordVPN이 자동으로 연결 (트래픽 요금 없음)",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.12.2.zip",
-    "sha256": "04f3027024920c349d66d02af152f3ec9399d91e0fd2ebf00eca207d6ef0aecc"
+    "file": "app-1.13.0.zip",
+    "sha256": "c09076508af04c0c04acaceb8f1842173c0bc3685990e40385cb0500b63c7eaf"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.12.2.exe",
-    "mac": "installers/ChannelManager-mac-1.12.2.zip"
+    "win": "installers/ChannelManager-Setup-1.13.0.exe",
+    "mac": "installers/ChannelManager-mac-1.13.0.zip"
   }
 }
