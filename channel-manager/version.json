@@ -1,13 +1,13 @@
 {
-  "version": "1.14.0",
-  "notes": "• GPT·Codex 등이 브라우저가 필요할 때 자기 크롬 대신 채널 크롬을 빌려 쓰는 명령: cmgr browser <채널> --url 주소 (그 채널 IP·로그인 그대로)\n• 다 쓰면 cmgr release <채널> [--close]\n• 빌려준 동안 다른 채널 업로드는 차례를 기다림",
+  "version": "1.15.0",
+  "notes": "• 영상·이미지 생성 계정 돌려 쓰기: cmgr gen → Flow 전용 계정(할말은한다)부터, 막히면 cmgr gen-blocked → 다음 계정(제미나이)으로 하나씩\n• 설정 ③에서 계정 순서·도구(Flow/제미나이)·넣기/빼기·막힘 풀기",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.14.0.zip",
-    "sha256": "7c17fcb5d39604a61fab7d48514cbcac30fe45ea114b83061ef93004b60e88c4"
+    "file": "app-1.15.0.zip",
+    "sha256": "29c97d204b4962ead49e6c8fde3a39ae191d9dc6cdb3f4f3f93e40c1378b2457"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.14.0.exe",
-    "mac": "installers/ChannelManager-mac-1.14.0.zip"
+    "win": "installers/ChannelManager-Setup-1.15.0.exe",
+    "mac": "installers/ChannelManager-mac-1.15.0.zip"
   }
 }
