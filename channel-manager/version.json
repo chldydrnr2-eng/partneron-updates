@@ -1,13 +1,13 @@
 {
-  "version": "1.17.2",
-  "notes": "• 작업표시줄로 채널 매니저를 띄웠는데, 누르지도 않은 다른 프로그램 창이 앞을 가져가면 채널 매니저를 다시 앞으로\n• 창 순서는 보통 윈도우 창처럼(1.17.1)",
+  "version": "1.17.3",
+  "notes": "• 채널 매니저를 작업표시줄로 다시 띄웠을 때 채널 창(멀티로그인·크롬)이 같이 안 돌아와서 빈 화면처럼 보이던 문제 수정",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.17.2.zip",
-    "sha256": "b8a8100511126e284bd31e4075080d26a7f5f76e0f7ccdd0a40e6cea1381cbc3"
+    "file": "app-1.17.3.zip",
+    "sha256": "2336fcb9edec5d1f0b6b0983b921cba3e8e8e204ad62e68801710ad339d9242e"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.17.2.exe",
-    "mac": "installers/ChannelManager-mac-1.17.2.zip"
+    "win": "installers/ChannelManager-Setup-1.17.3.exe",
+    "mac": "installers/ChannelManager-mac-1.17.3.zip"
   }
 }
