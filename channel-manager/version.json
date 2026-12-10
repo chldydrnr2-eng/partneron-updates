@@ -1,13 +1,13 @@
 {
-  "version": "1.16.0",
-  "notes": "• 멀티로그인 연결: 설정 ⑤에 멀티로그인 API 토큰을 넣으면, 채널을 누를 때 그 채널의 멀티로그인 프로필이 열려요(채널마다 기기 지문 분리)\n• 프로필이 없는 채널은 자동으로 만들고 프록시(127.0.0.1:채널 포트)도 자동으로 넣어요\n• GPT 업로드(cmgr upload)·생성(gen)·빌려주기(browser)도 멀티로그인 프로필로 동작\n• 멀티로그인 프로그램이 꺼져 있으면 켜 보고, 안 되면 알려 줌",
+  "version": "1.16.1",
+  "notes": "• 창 순서 개선: '항상 위' 게임 창이 없을 때는 채널 매니저가 보통 창처럼 동작 → 다른 프로그램이 새 창을 열면 그 창이 위에 떠요\n• 채널 매니저가 '항상 위'인 동안 다른 프로그램이 새 창을 띄우면 바로 양보\n• 기록(log)에 다른 프로그램 창 제목은 남기지 않음\n• 멀티로그인 연결(1.16.0) 포함",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.0.zip",
-    "sha256": "73d3a13e9d74cace1576f547335297095f1a02a6756d75a0f5016849932cc610"
+    "file": "app-1.16.1.zip",
+    "sha256": "8c848301623dc18f2331ee9e047e53167e1ec9b24374f9ccff10bbca26cd7b4f"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.0.exe",
-    "mac": "installers/ChannelManager-mac-1.16.0.zip"
+    "win": "installers/ChannelManager-Setup-1.16.1.exe",
+    "mac": "installers/ChannelManager-mac-1.16.1.zip"
   }
 }
