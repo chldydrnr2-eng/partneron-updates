@@ -1,13 +1,13 @@
 {
-  "version": "1.16.2",
-  "notes": "• 멀티로그인에서 프로필을 직접 켤 때 '프록시 실패'가 나던 문제 수정: 방금 켠 멀티로그인 채널을 가장 먼저 연결\n• 멀티로그인 연결 시 동시 연결 채널 수를 4로(여러 프로필을 같이 켜도 연결을 서로 뺏지 않게)\n• 창 순서 개선·멀티로그인 연결(1.16.0~1.16.1) 포함",
+  "version": "1.16.3",
+  "notes": "• 멀티로그인 [연결]이 '자동화 토큰을 못 만들었어요'로 실패하던 문제 수정(멀티로그인 서버 보안이 파이썬 기본 접속 이름을 막고 있었음 → 'ChannelManager' 이름으로 접속)\n• 그래도 막히면 원인을 알기 쉽게 안내",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.2.zip",
-    "sha256": "1d358c6e5eb6ac5d5cfc7fccc7b31cfeb78dee66336655fdd68b68f3fa62f344"
+    "file": "app-1.16.3.zip",
+    "sha256": "9749fcf9a00a2448956e3e688efef9495cab2c9f4b8dd7028ea6187e50ead23b"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.2.exe",
-    "mac": "installers/ChannelManager-mac-1.16.2.zip"
+    "win": "installers/ChannelManager-Setup-1.16.3.exe",
+    "mac": "installers/ChannelManager-mac-1.16.3.zip"
   }
 }
