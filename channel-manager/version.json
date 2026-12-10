@@ -1,13 +1,13 @@
 {
-  "version": "1.16.3",
-  "notes": "• 멀티로그인 [연결]이 '자동화 토큰을 못 만들었어요'로 실패하던 문제 수정(멀티로그인 서버 보안이 파이썬 기본 접속 이름을 막고 있었음 → 'ChannelManager' 이름으로 접속)\n• 그래도 막히면 원인을 알기 쉽게 안내",
+  "version": "1.16.4",
+  "notes": "• 멀티로그인 프로필을 켠 직후 멀티로그인 프로그램 창이 저절로 앞으로 튀어나와 채널 창을 가리던 문제 수정(저절로 나오면 내려 줌)\n• 채널 창을 보여 주기 전에 숨겨지던 경우 수정\n• 멀티로그인 프로그램이 꺼져 있으면 최소화된 채로 자동 실행\n• 프로필 이름 띄어쓰기가 달라도 같은 채널로 찾음",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.3.zip",
-    "sha256": "9749fcf9a00a2448956e3e688efef9495cab2c9f4b8dd7028ea6187e50ead23b"
+    "file": "app-1.16.4.zip",
+    "sha256": "a7e5a9c793db87783b2de35c56a91186567666541b82d67a4280de09ad839334"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.3.exe",
-    "mac": "installers/ChannelManager-mac-1.16.3.zip"
+    "win": "installers/ChannelManager-Setup-1.16.4.exe",
+    "mac": "installers/ChannelManager-mac-1.16.4.zip"
   }
 }
