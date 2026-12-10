@@ -1,13 +1,13 @@
 {
-  "version": "1.16.8",
-  "notes": "• GPT 업로드·빌려주기로 뒤에서 켠 채널 브라우저가 앞으로 튀어나와 지금 쓰던 창을 뒤로 밀던 문제 수정(숨기고 쓰던 창으로 되돌림)\n• GPT가 '보여 줘(--show)'로 채널을 열어도 지금 쓰는 창을 뺏지 않음\n• 작업표시줄로 최소화할 때 다시 띄우던 동작 제거(일부러 내릴 때 방해됨)",
+  "version": "1.17.0",
+  "notes": "• '📌 맨 위 고정' 버튼 추가(화면 오른쪽 위): 켜면 채널 매니저와 채널 창이 다른 어떤 창보다 항상 위에 있어요. 다시 누르면 해제\n• 고정 상태는 다음에 켤 때도 유지",
   "min_python": "3.12.0",
   "app": {
-    "file": "app-1.16.8.zip",
-    "sha256": "e23bb646b6a683a5edba32dd9a0418bea852a465ca26bce12be8cbdd96dc9556"
+    "file": "app-1.17.0.zip",
+    "sha256": "98c090da4cea3ba572dbc7bd58e4e765d7a9824a89fdcea05782a83a1db20c9f"
   },
   "installer": {
-    "win": "installers/ChannelManager-Setup-1.16.8.exe",
-    "mac": "installers/ChannelManager-mac-1.16.8.zip"
+    "win": "installers/ChannelManager-Setup-1.17.0.exe",
+    "mac": "installers/ChannelManager-mac-1.17.0.zip"
   }
 }
